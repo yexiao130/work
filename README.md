@@ -37,7 +37,7 @@
 
 一个用来解决「今天吃什么」的抽卡应用。单文件、纯前端、离线可用。
 
-**在线演示**：https://yexiao130.github.io/dl-course-2026/
+**在线演示**：https://yexiao130.github.io/work/
 
 主要功能：
 
